@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Génesis - Capítulo IV</title>
+    
+    <style type="text/css">
+        /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
+        *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='reset'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button, [role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]{display:none}
+        .mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-10{margin-bottom:2.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-6{margin-top:1.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+        .block{display:block}.h-screen{height:100vh}.w-80{width:20rem}
+        .overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}
+        .border-b-2{border-bottom-width:2px}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity))}
+        .bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity))}
+        .bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity))}
+        .bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}
+        .p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.pb-5{padding-bottom:1.25rem}
+        .text-center{text-align:center}.text-justify{text-align:justify}
+        .text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}
+        .text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}
+        .font-bold{font-weight:700}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}
+        .text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity))}
+        .text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity))}
+        .text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity))}
+        .text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity))}
+        .shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;-webkit-backdrop-filter:backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+        .space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}
+        .space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}
+        @media (min-width:1024px){.lg\:p-12{padding:3rem}}
+
+        /* --- Estilos Personalizados --- */
+        body{background-color:#f3f0e9;font-family:'Helvetica Neue',Arial,sans-serif;color:#4a4a4a}
+        .textum-classicum{font-family:'Georgia','Times New Roman',serif}
+        .verbum, .oratio{cursor:pointer;transition:background-color .2s ease-in-out, box-shadow .2s ease-in-out;}
+        .oratio:hover{background-color:#e0d8c7}.verbum:hover{background-color:#ede6d6}
+        .activus{background-color:#cbbca7!important;font-weight:700}
+        
+        /* --- LAYOUT RESPONSIVO (Móvil Primero) --- */
+
+        /* 1. Estilos base para MÓVIL (se aplican por defecto) */
+        .main-layout { 
+            padding: 1rem;
+            /* Se añade un padding inferior para que el último párrafo no quede oculto por el panel fijo.
+               El valor (45vh + 2rem) corresponde a la altura del panel + un margen extra. */
+            padding-bottom: calc(45vh + 2rem);
+        }
+
+        #marginalia-sinistra { 
+            position: fixed;   /* Fija el panel a la ventana del navegador */
+            bottom: 0;         /* Lo ancla a la parte inferior */
+            left: 0;           /* Ocupa todo el ancho */
+            right: 0;
+            width: 100%;
+            height: 45vh;      /* Altura del 45% de la pantalla */
+            z-index: 50;       /* Se asegura que esté por encima del texto */
+            border-top: 2px solid #d6d3d1; /* Borde superior para separarlo visualmente */
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.1); /* Sombra para darle profundidad */
+            transform: translateY(0); /* Estado inicial para transiciones */
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        /* 2. Estilos para ORDENADOR (se aplican solo si la pantalla mide 1024px o más) */
+        @media (min-width: 1024px) {
+            .main-layout { 
+                display: grid; 
+                grid-template-columns: 22rem 1fr; /* Crea las dos columnas */
+                gap: 2rem;
+                padding: 2rem; /* Restaura el padding original */
+            }
+
+            #marginalia-sinistra { 
+                position: sticky; /* Vuelve a ser un panel lateral fijo */
+                top: 2rem; 
+                bottom: auto; /* Resetea las propiedades de móvil */
+                left: auto;
+                right: auto;
+                height: calc(100vh - 4rem); /* Altura fija relativa a la pantalla */
+                width: auto; /* El ancho lo define el grid */
+                border-top: none; /* Quita el borde superior */
+                box-shadow: var(--tw-shadow-xl); /* Restaura la sombra original */
+            }
+        }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <div class="main-layout">
+        <!-- Contenido Principal -->
+        <main>
+            <header class="text-center mb-10 border-b-2 border-stone-300 pb-5">
+                <h1 class="text-5xl textum-classicum text-gray-800">Génesis</h1>
+                <h2 class="text-2xl text-gray-600 mt-2">Capítulo IV</h2>
+            </header>
+            
+            <div id="paragrafus-contentus" class="textum-classicum text-xl leading-relaxed text-justify bg-white p-8 lg:p-12 rounded-lg shadow-lg">
+                <!-- El parágrafo interactivo se generará aquí -->
+            </div>
+            
+            <footer class="text-center mt-6 text-sm text-gray-500">
+                <p><i>Haz clic en una palabra para ver su análisis. Haz clic en una frase para ver su traducción.</i></p>
+            </footer>
+        </main>
+
+        <!-- Panel de Análisis -->
+        <aside id="marginalia-sinistra" class="bg-white p-6 rounded-t-lg lg:rounded-lg overflow-y-auto">
+            <div id="marginalia-contentus">
+                <!-- El contenido se insertará aquí dinámicamente -->
+            </div>
+        </aside>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        // =========================================================================================
+        // === INICIO DE LA ZONA DE DATOS ===
+        // =========================================================================================
+        const paragrafus = {
+            id: 4,
+            orationes: [
+                {
+                    id_orationis: 'o1',
+                    textus_latinus: "1. Adam vero cognovit uxorem suam Hevam, quae concepit et peperit Cain, dicens: Possedi hominem per Deum.",
+                    translationes: { es: '<strong>Español</strong>: Y Adán conoció a su mujer Eva, la cual concibió y dio a luz a Caín, diciendo: He adquirido un varón por medio de Dios.' },
+                    verba: [
+                        { id_verbi: 'v1_1', terminus: 'Adam', analysis_morphologicus: 'Nombre propio (Adam), indeclinable', significationes: { es: 'Adán' } },
+                        { id_verbi: 'v1_2', terminus: 'vero', analysis_morphologicus: 'Adverbio', significationes: { es: 'en verdad, pero' } },
+                        { id_verbi: 'v1_3', terminus: 'cognovit', analysis_morphologicus: 'Verbo (cognōscō, cognōscere, cognōvī, cognitum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'conoció, tuvo relaciones con' } },
+                        { id_verbi: 'v1_4', terminus: 'uxorem', analysis_morphologicus: 'Sustantivo (uxor, uxōris), acusativo, femenino, singular, 3ª declinación', significationes: { es: 'esposa' } },
+                        { id_verbi: 'v1_5', terminus: 'suam', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, femenino, singular', significationes: { es: 'su (de él)' } },
+                        { id_verbi: 'v1_6', terminus: 'Hevam', analysis_morphologicus: 'Nombre propio (Heva, Hevae), acusativo, femenino, singular, 1ª declinación', significationes: { es: 'Eva' } },
+                        { id_verbi: 'v1_7', terminus: 'quae', analysis_morphologicus: 'Pronombre relativo, nominativo, femenino, singular', significationes: { es: 'la cual, quien' } },
+                        { id_verbi: 'v1_8', terminus: 'concepit', analysis_morphologicus: 'Verbo (concipiō, concipere, concēpī, conceptum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'concibió' } },
+                        { id_verbi: 'v1_9', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v1_10', terminus: 'peperit', analysis_morphologicus: 'Verbo (pariō, parere, peperī, partum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'dio a luz' } },
+                        { id_verbi: 'v1_11', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), acusativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v1_12', terminus: 'dicens', analysis_morphologicus: 'Verbo (dīcō, dīcere, dīxī, dictum), participio presente, nominativo, femenino, singular', significationes: { es: 'diciendo' } },
+                        { id_verbi: 'v1_13', terminus: 'Possedi', analysis_morphologicus: 'Verbo (possideō, possidēre, possēdī, possessum), 1ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'he poseído, he adquirido' } },
+                        { id_verbi: 'v1_14', terminus: 'hominem', analysis_morphologicus: 'Sustantivo (homō, hominis), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'un hombre, un varón' } },
+                        { id_verbi: 'v1_15', terminus: 'per', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'por, a través de' } },
+                        { id_verbi: 'v1_16', terminus: 'Deum', analysis_morphologicus: 'Sustantivo (Deus, Deī), acusativo, masculino, singular, 2ª declinación', significationes: { es: 'Dios' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o2',
+                    textus_latinus: "2. Rursumque peperit fratrem ejus Abel. Fuit autem Abel pastor ovium, et Cain agricola.",
+                    translationes: { es: '<strong>Español</strong>: Y de nuevo dio a luz a su hermano Abel. Y fue Abel pastor de ovejas, y Caín agricultor.' },
+                    verba: [
+                        { id_verbi: 'v2_1', terminus: 'Rursumque', analysis_morphologicus: 'Compuesto de Rursum (adverbio - de nuevo) y -que (conjunción copulativa - y)', significationes: { es: 'y de nuevo' } },
+                        { id_verbi: 'v2_2', terminus: 'peperit', analysis_morphologicus: 'Verbo (pariō, parere, peperī, partum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'dio a luz' } },
+                        { id_verbi: 'v2_3', terminus: 'fratrem', analysis_morphologicus: 'Sustantivo (frāter, frātris), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'hermano' } },
+                        { id_verbi: 'v2_4', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino, singular', significationes: { es: 'de él, su' } },
+                        { id_verbi: 'v2_5', terminus: 'Abel', analysis_morphologicus: 'Nombre propio (Abel), acusativo/nominativo, masculino, singular (indeclinable)', significationes: { es: 'Abel' } },
+                        { id_verbi: 'v2_6', terminus: 'Fuit', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, perfecto de indicativo', significationes: { es: 'fue' } },
+                        { id_verbi: 'v2_7', terminus: 'autem', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'pero, y' } },
+                        { id_verbi: 'v2_8', terminus: 'pastor', analysis_morphologicus: 'Sustantivo (pāstor, pāstōris), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'pastor' } },
+                        { id_verbi: 'v2_9', terminus: 'ovium', analysis_morphologicus: 'Sustantivo (ovis, ovis), genitivo, femenino, plural, 3ª declinación', significationes: { es: 'de las ovejas' } },
+                        { id_verbi: 'v2_10', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v2_11', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v2_12', terminus: 'agricola', analysis_morphologicus: 'Sustantivo (agricola, agricolae), nominativo, masculino, singular, 1ª declinación', significationes: { es: 'agricultor' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o3',
+                    textus_latinus: "3. Factum est autem post multos dies ut offerret Cain de fructibus terrae munera Domino.",
+                    translationes: { es: '<strong>Español</strong>: Y aconteció después de muchos días que Caín ofreció al Señor dones de los frutos de la tierra.' },
+                    verba: [
+                        { id_verbi: 'v3_1', terminus: 'Factum est', analysis_morphologicus: 'Verbo (fīō, fierī, factus sum), 3ª persona singular, perfecto de indicativo, voz pasiva', significationes: { es: 'aconteció, sucedió' } },
+                        { id_verbi: 'v3_2', terminus: 'autem', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'ahora bien, y' } },
+                        { id_verbi: 'v3_3', terminus: 'post', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'después de' } },
+                        { id_verbi: 'v3_4', terminus: 'multos', analysis_morphologicus: 'Adjetivo (multus, multa, multum), acusativo, masculino, plural', significationes: { es: 'muchos' } },
+                        { id_verbi: 'v3_5', terminus: 'dies', analysis_morphologicus: 'Sustantivo (diēs, diēī), acusativo, masculino, plural, 5ª declinación', significationes: { es: 'días' } },
+                        { id_verbi: 'v3_6', terminus: 'ut', analysis_morphologicus: 'Conjunción subordinante', significationes: { es: 'que' } },
+                        { id_verbi: 'v3_7', terminus: 'offerret', analysis_morphologicus: 'Verbo (offerō, offerre, obtulī, oblātum), 3ª persona singular, imperfecto de subjuntivo, voz activa', significationes: { es: 'ofreciera' } },
+                        { id_verbi: 'v3_8', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v3_9', terminus: 'de', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'de, desde' } },
+                        { id_verbi: 'v3_10', terminus: 'fructibus', analysis_morphologicus: 'Sustantivo (frūctus, frūctūs), ablativo, masculino, plural, 4ª declinación', significationes: { es: 'de los frutos' } },
+                        { id_verbi: 'v3_11', terminus: 'terrae', analysis_morphologicus: 'Sustantivo (terra, terrae), genitivo, femenino, singular, 1ª declinación', significationes: { es: 'de la tierra' } },
+                        { id_verbi: 'v3_12', terminus: 'munera', analysis_morphologicus: 'Sustantivo (mūnus, mūneris), acusativo, neutro, plural, 3ª declinación', significationes: { es: 'dones, ofrendas' } },
+                        { id_verbi: 'v3_13', terminus: 'Domino', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), dativo, masculino, singular, 2ª declinación', significationes: { es: 'al Señor' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o4',
+                    textus_latinus: "4. Abel quoque obtulit de primogenitis gregis sui, et de adipibus eorum: et respexit Dominus ad Abel, et ad munera ejus.",
+                    translationes: { es: '<strong>Español</strong>: Abel también ofreció de los primogénitos de su rebaño, y de la grasa de ellos. Y el Señor miró con agrado a Abel y a sus dones.' },
+                    verba: [
+                        { id_verbi: 'v4_1', terminus: 'Abel', analysis_morphologicus: 'Nombre propio (Abel), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Abel' } },
+                        { id_verbi: 'v4_2', terminus: 'quoque', analysis_morphologicus: 'Adverbio', significationes: { es: 'también' } },
+                        { id_verbi: 'v4_3', terminus: 'obtulit', analysis_morphologicus: 'Verbo (offerō, offerre, obtulī, oblātum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'ofreció' } },
+                        { id_verbi: 'v4_4', terminus: 'de', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'de, de entre' } },
+                        { id_verbi: 'v4_5', terminus: 'primogenitis', analysis_morphologicus: 'Sustantivo (prīmōgenitus, -ī), ablativo, masculino/neutro, plural, 2ª declinación', significationes: { es: 'de los primogénitos' } },
+                        { id_verbi: 'v4_6', terminus: 'gregis', analysis_morphologicus: 'Sustantivo (grex, gregis), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'del rebaño' } },
+                        { id_verbi: 'v4_7', terminus: 'sui', analysis_morphologicus: 'Pronombre posesivo (suus, sua, suum), genitivo, masculino, singular', significationes: { es: 'suyo, de él' } },
+                        { id_verbi: 'v4_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v4_9', terminus: 'adipibus', analysis_morphologicus: 'Sustantivo (adeps, adipis), ablativo, masculino/femenino, plural, 3ª declinación', significationes: { es: 'de la grasa' } },
+                        { id_verbi: 'v4_10', terminus: 'eorum', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino/neutro, plural', significationes: { es: 'de ellos' } },
+                        { id_verbi: 'v4_11', terminus: 'respexit', analysis_morphologicus: 'Verbo (respiciō, respicere, respexī, respectum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'miró con agrado, atendió' } },
+                        { id_verbi: 'v4_12', terminus: 'Dominus', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'el Señor' } },
+                        { id_verbi: 'v4_13', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'hacia, a' } },
+                        { id_verbi: 'v4_14', terminus: 'munera', analysis_morphologicus: 'Sustantivo (mūnus, mūneris), acusativo, neutro, plural, 3ª declinación', significationes: { es: 'dones, ofrendas' } },
+                        { id_verbi: 'v4_15', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino, singular', significationes: { es: 'de él, su' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o5',
+                    textus_latinus: "5. Ad Cain vero, et ad munera illius non respexit: iratusque est Cain vehementer, et concidit vultus ejus.",
+                    translationes: { es: '<strong>Español</strong>: Pero a Caín y a sus dones no miró con agrado. Y se enfureció Caín enormemente, y decayó su semblante.' },
+                    verba: [
+                        { id_verbi: 'v5_1', terminus: 'Ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a, hacia' } },
+                        { id_verbi: 'v5_2', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), acusativo/nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v5_3', terminus: 'vero', analysis_morphologicus: 'Adverbio', significationes: { es: 'pero, en verdad' } },
+                        { id_verbi: 'v5_4', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v5_5', terminus: 'munera', analysis_morphologicus: 'Sustantivo (mūnus, mūneris), acusativo, neutro, plural, 3ª declinación', significationes: { es: 'dones, ofrendas' } },
+                        { id_verbi: 'v5_6', terminus: 'illius', analysis_morphologicus: 'Pronombre demostrativo (ille, illa, illud), genitivo, masculino, singular', significationes: { es: 'de aquel, su' } },
+                        { id_verbi: 'v5_7', terminus: 'non', analysis_morphologicus: 'Adverbio de negación', significationes: { es: 'no' } },
+                        { id_verbi: 'v5_8', terminus: 'respexit', analysis_morphologicus: 'Verbo (respiciō, respicere, respexī, respectum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'miró con agrado, atendió' } },
+                        { id_verbi: 'v5_9', terminus: 'iratusque', analysis_morphologicus: 'Compuesto de īrātus (participio perfecto de īrāscor - enojado) y -que (conjunción - y)', significationes: { es: 'y se enojó' } },
+                        { id_verbi: 'v5_10', terminus: 'est', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, presente de indicativo', significationes: { es: 'está, es' } },
+                        { id_verbi: 'v5_11', terminus: 'vehementer', analysis_morphologicus: 'Adverbio', significationes: { es: 'enormemente, vehementemente' } },
+                        { id_verbi: 'v5_12', terminus: 'concidit', analysis_morphologicus: 'Verbo (concidō, concidere, concidī), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'decayó, se abatió' } },
+                        { id_verbi: 'v5_13', terminus: 'vultus', analysis_morphologicus: 'Sustantivo (vultus, vultūs), nominativo, masculino, singular, 4ª declinación', significationes: { es: 'semblante, rostro' } },
+                        { id_verbi: 'v5_14', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino, singular', significationes: { es: 'de él, su' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o6',
+                    textus_latinus: "6. Dixitque Dominus ad eum: Quare iratus es? et cur concidit facies tua?",
+                    translationes: { es: '<strong>Español</strong>: Y le dijo el Señor: ¿Por qué te has enfurecido? ¿Y por qué ha decaído tu rostro?' },
+                    verba: [
+                        { id_verbi: 'v6_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (verbo dīcō, 3ª pers. sing. perfecto - dijo) y -que (conjunción - y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v6_2', terminus: 'Dominus', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'el Señor' } },
+                        { id_verbi: 'v6_3', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a' } },
+                        { id_verbi: 'v6_4', terminus: 'eum', analysis_morphologicus: 'Pronombre personal (is, ea, id), acusativo, masculino, singular', significationes: { es: 'él, le' } },
+                        { id_verbi: 'v6_5', terminus: 'Quare', analysis_morphologicus: 'Adverbio interrogativo', significationes: { es: '¿Por qué?' } },
+                        { id_verbi: 'v6_6', terminus: 'iratus', analysis_morphologicus: 'Adjetivo (īrātus, -a, -um), nominativo, masculino, singular', significationes: { es: 'enojado, enfurecido' } },
+                        { id_verbi: 'v6_7', terminus: 'es', analysis_morphologicus: 'Verbo (sum, esse, fuī), 2ª persona singular, presente de indicativo', significationes: { es: 'estás, eres' } },
+                        { id_verbi: 'v6_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v6_9', terminus: 'cur', analysis_morphologicus: 'Adverbio interrogativo', significationes: { es: '¿Por qué?' } },
+                        { id_verbi: 'v6_10', terminus: 'concidit', analysis_morphologicus: 'Verbo (concidō, concidere, concidī), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'decayó, se abatió' } },
+                        { id_verbi: 'v6_11', terminus: 'facies', analysis_morphologicus: 'Sustantivo (faciēs, faciēī), nominativo, femenino, singular, 5ª declinación', significationes: { es: 'rostro, cara' } },
+                        { id_verbi: 'v6_12', terminus: 'tua', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), nominativo, femenino, singular', significationes: { es: 'tu, tuyo' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o7',
+                    textus_latinus: "7. nonne si bene egeris, recipies: sin autem male, statim in foribus peccatum aderit? sed sub te erit appetitus ejus, et tu dominaberis illius.",
+                    translationes: { es: '<strong>Español</strong>: ¿No es cierto que si obras bien, serás aceptado; pero si obras mal, al instante el pecado estará a las puertas? Pero su deseo estará bajo tu poder, y tú lo dominarás.' },
+                    verba: [
+                        { id_verbi: 'v7_1', terminus: 'nonne', analysis_morphologicus: 'Partícula interrogativa (espera respuesta afirmativa)', significationes: { es: '¿Acaso no...?' } },
+                        { id_verbi: 'v7_2', terminus: 'si', analysis_morphologicus: 'Conjunción condicional', significationes: { es: 'si' } },
+                        { id_verbi: 'v7_3', terminus: 'bene', analysis_morphologicus: 'Adverbio', significationes: { es: 'bien' } },
+                        { id_verbi: 'v7_4', terminus: 'egeris', analysis_morphologicus: 'Verbo (agō, agere, ēgī, āctum), 2ª persona singular, futuro perfecto de indicativo, voz activa', significationes: { es: 'obras, actúas' } },
+                        { id_verbi: 'v7_5', terminus: 'recipies', analysis_morphologicus: 'Verbo (recipiō, recipere, recēpī, receptum), 2ª persona singular, futuro de indicativo, voz activa', significationes: { es: 'recibirás, serás aceptado' } },
+                        { id_verbi: 'v7_6', terminus: 'sin', analysis_morphologicus: 'Conjunción condicional', significationes: { es: 'pero si' } },
+                        { id_verbi: 'v7_7', terminus: 'autem', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'en cambio, pero' } },
+                        { id_verbi: 'v7_8', terminus: 'male', analysis_morphologicus: 'Adverbio', significationes: { es: 'mal' } },
+                        { id_verbi: 'v7_9', terminus: 'statim', analysis_morphologicus: 'Adverbio', significationes: { es: 'al instante' } },
+                        { id_verbi: 'v7_10', terminus: 'in', analysis_morphologicus: 'Preposición de ablativo/acusativo. Aquí ablativo', significationes: { es: 'en' } },
+                        { id_verbi: 'v7_11', terminus: 'foribus', analysis_morphologicus: 'Sustantivo (foris, foris), ablativo, femenino, plural, 3ª declinación', significationes: { es: 'en las puertas' } },
+                        { id_verbi: 'v7_12', terminus: 'peccatum', analysis_morphologicus: 'Sustantivo (peccātum, -ī), nominativo, neutro, singular, 2ª declinación', significationes: { es: 'el pecado' } },
+                        { id_verbi: 'v7_13', terminus: 'aderit', analysis_morphologicus: 'Verbo (adsum, adesse, adfuī), 3ª persona singular, futuro de indicativo', significationes: { es: 'estará presente' } },
+                        { id_verbi: 'v7_14', terminus: 'sed', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'pero' } },
+                        { id_verbi: 'v7_15', terminus: 'sub', analysis_morphologicus: 'Preposición de acusativo/ablativo. Aquí acusativo', significationes: { es: 'bajo' } },
+                        { id_verbi: 'v7_16', terminus: 'te', analysis_morphologicus: 'Pronombre personal (tū), acusativo', significationes: { es: 'ti, tu poder' } },
+                        { id_verbi: 'v7_17', terminus: 'erit', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, futuro de indicativo', significationes: { es: 'será, estará' } },
+                        { id_verbi: 'v7_18', terminus: 'appetitus', analysis_morphologicus: 'Sustantivo (appetītus, -ūs), nominativo, masculino, singular, 4ª declinación', significationes: { es: 'deseo, apetito' } },
+                        { id_verbi: 'v7_19', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, neutro, singular', significationes: { es: 'de ello, su' } },
+                        { id_verbi: 'v7_20', terminus: 'tu', analysis_morphologicus: 'Pronombre personal (tū), nominativo', significationes: { es: 'tú' } },
+                        { id_verbi: 'v7_21', terminus: 'dominaberis', analysis_morphologicus: 'Verbo (dominor, dominārī, dominātus sum), 2ª persona singular, futuro de indicativo, deponente', significationes: { es: 'dominarás' } },
+                        { id_verbi: 'v7_22', terminus: 'illius', analysis_morphologicus: 'Pronombre demostrativo (ille, illa, illud), genitivo, neutro, singular', significationes: { es: 'a ello' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o8',
+                    textus_latinus: "8. Dixitque Cain ad Abel fratrem suum: Egrediamur foras. Cumque essent in agro, consurrexit Cain adversus fratrem suum Abel, et interfecit eum.",
+                    translationes: { es: '<strong>Español</strong>: Y dijo Caín a su hermano Abel: Salgamos fuera. Y cuando estaban en el campo, se levantó Caín contra su hermano Abel, y lo mató.' },
+                    verba: [
+                        { id_verbi: 'v8_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (dijo) y -que (y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v8_2', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v8_3', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a' } },
+                        { id_verbi: 'v8_4', terminus: 'Abel', analysis_morphologicus: 'Nombre propio (Abel), acusativo, masculino, singular (indeclinable)', significationes: { es: 'Abel' } },
+                        { id_verbi: 'v8_5', terminus: 'fratrem', analysis_morphologicus: 'Sustantivo (frāter, frātris), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'hermano' } },
+                        { id_verbi: 'v8_6', terminus: 'suum', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, masculino, singular', significationes: { es: 'su, suyo' } },
+                        { id_verbi: 'v8_7', terminus: 'Egrediamur', analysis_morphologicus: 'Verbo (ēgredior, ēgredī, ēgressus sum), 1ª persona plural, presente de subjuntivo, deponente', significationes: { es: 'salgamos' } },
+                        { id_verbi: 'v8_8', terminus: 'foras', analysis_morphologicus: 'Adverbio', significationes: { es: 'fuera, al exterior' } },
+                        { id_verbi: 'v8_9', terminus: 'Cumque', analysis_morphologicus: 'Compuesto de cum (conjunción - cuando) y -que (y)', significationes: { es: 'y cuando' } },
+                        { id_verbi: 'v8_10', terminus: 'essent', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona plural, imperfecto de subjuntivo', significationes: { es: 'estaban' } },
+                        { id_verbi: 'v8_11', terminus: 'in', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'en' } },
+                        { id_verbi: 'v8_12', terminus: 'agro', analysis_morphologicus: 'Sustantivo (ager, agrī), ablativo, masculino, singular, 2ª declinación', significationes: { es: 'en el campo' } },
+                        { id_verbi: 'v8_13', terminus: 'consurrexit', analysis_morphologicus: 'Verbo (cōnsurgō, cōnsurgere, cōnsurrēxī, cōnsurrēctum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'se levantó' } },
+                        { id_verbi: 'v8_14', terminus: 'adversus', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'contra' } },
+                        { id_verbi: 'v8_15', terminus: 'interfecit', analysis_morphologicus: 'Verbo (interficiō, interficere, interfēcī, interfectum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'mató' } },
+                        { id_verbi: 'v8_16', terminus: 'eum', analysis_morphologicus: 'Pronombre personal (is, ea, id), acusativo, masculino, singular', significationes: { es: 'lo, a él' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o9',
+                    textus_latinus: "9. Et ait Dominus ad Cain: Ubi est Abel frater tuus? Qui respondit: Nescio: num custos fratris mei sum ego?",
+                    translationes: { es: '<strong>Español</strong>: Y dijo el Señor a Caín: ¿Dónde está tu hermano Abel? El cual respondió: No sé. ¿Acaso soy yo el guardián de mi hermano?' },
+                    verba: [
+                        { id_verbi: 'v9_1', terminus: 'Et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v9_2', terminus: 'ait', analysis_morphologicus: 'Verbo (aiō), 3ª persona singular, perfecto de indicativo, defectivo', significationes: { es: 'dijo' } },
+                        { id_verbi: 'v9_3', terminus: 'Dominus', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'el Señor' } },
+                        { id_verbi: 'v9_4', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a' } },
+                        { id_verbi: 'v9_5', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), acusativo, masculino, singular (indeclinable)', significationes: { es: 'a Caín' } },
+                        { id_verbi: 'v9_6', terminus: 'Ubi', analysis_morphologicus: 'Adverbio interrogativo', significationes: { es: '¿Dónde?' } },
+                        { id_verbi: 'v9_7', terminus: 'est', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, presente de indicativo', significationes: { es: 'está' } },
+                        { id_verbi: 'v9_8', terminus: 'Abel', analysis_morphologicus: 'Nombre propio (Abel), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Abel' } },
+                        { id_verbi: 'v9_9', terminus: 'frater', analysis_morphologicus: 'Sustantivo (frāter, frātris), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'hermano' } },
+                        { id_verbi: 'v9_10', terminus: 'tuus', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), nominativo, masculino, singular', significationes: { es: 'tu, tuyo' } },
+                        { id_verbi: 'v9_11', terminus: 'Qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'quien, el cual' } },
+                        { id_verbi: 'v9_12', terminus: 'respondit', analysis_morphologicus: 'Verbo (respondeō, respondēre, respondī, respōnsum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'respondió' } },
+                        { id_verbi: 'v9_13', terminus: 'Nescio', analysis_morphologicus: 'Verbo (nesciō, nescīre, nescīvī, nescītum), 1ª persona singular, presente de indicativo, voz activa', significationes: { es: 'no sé' } },
+                        { id_verbi: 'v9_14', terminus: 'num', analysis_morphologicus: 'Partícula interrogativa (espera respuesta negativa)', significationes: { es: '¿Acaso?' } },
+                        { id_verbi: 'v9_15', terminus: 'custos', analysis_morphologicus: 'Sustantivo (cūstōs, cūstōdis), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'guardián, custodio' } },
+                        { id_verbi: 'v9_16', terminus: 'fratris', analysis_morphologicus: 'Sustantivo (frāter, frātris), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'de mi hermano' } },
+                        { id_verbi: 'v9_17', terminus: 'mei', analysis_morphologicus: 'Adjetivo posesivo (meus, mea, meum), genitivo, masculino, singular', significationes: { es: 'mío' } },
+                        { id_verbi: 'v9_18', terminus: 'sum', analysis_morphologicus: 'Verbo (sum, esse, fuī), 1ª persona singular, presente de indicativo', significationes: { es: 'soy' } },
+                        { id_verbi: 'v9_19', terminus: 'ego', analysis_morphologicus: 'Pronombre personal (ego), nominativo', significationes: { es: 'yo' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o10',
+                    textus_latinus: "10. Dixitque ad eum: Quid fecisti? vox sanguinis fratris tui clamat ad me de terra.",
+                    translationes: { es: '<strong>Español</strong>: Y le dijo: ¿Qué has hecho? La voz de la sangre de tu hermano clama a mí desde la tierra.' },
+                    verba: [
+                        { id_verbi: 'v10_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (dijo) y -que (y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v10_2', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a' } },
+                        { id_verbi: 'v10_3', terminus: 'eum', analysis_morphologicus: 'Pronombre personal (is, ea, id), acusativo, masculino, singular', significationes: { es: 'él, le' } },
+                        { id_verbi: 'v10_4', terminus: 'Quid', analysis_morphologicus: 'Pronombre interrogativo, acusativo, neutro, singular', significationes: { es: '¿Qué?' } },
+                        { id_verbi: 'v10_5', terminus: 'fecisti', analysis_morphologicus: 'Verbo (faciō, facere, fēcī, factum), 2ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'has hecho' } },
+                        { id_verbi: 'v10_6', terminus: 'vox', analysis_morphologicus: 'Sustantivo (vōx, vōcis), nominativo, femenino, singular, 3ª declinación', significationes: { es: 'la voz' } },
+                        { id_verbi: 'v10_7', terminus: 'sanguinis', analysis_morphologicus: 'Sustantivo (sanguis, sanguinis), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'de la sangre' } },
+                        { id_verbi: 'v10_8', terminus: 'fratris', analysis_morphologicus: 'Sustantivo (frāter, frātris), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'de tu hermano' } },
+                        { id_verbi: 'v10_9', terminus: 'tui', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), genitivo, masculino, singular', significationes: { es: 'tuyo' } },
+                        { id_verbi: 'v10_10', terminus: 'clamat', analysis_morphologicus: 'Verbo (clāmō, clāmāre, clāmāvī, clāmātum), 3ª persona singular, presente de indicativo, voz activa', significationes: { es: 'clama' } },
+                        { id_verbi: 'v10_11', terminus: 'me', analysis_morphologicus: 'Pronombre personal (ego), acusativo', significationes: { es: 'a mí' } },
+                        { id_verbi: 'v10_12', terminus: 'de', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'desde' } },
+                        { id_verbi: 'v10_13', terminus: 'terra', analysis_morphologicus: 'Sustantivo (terra, terrae), ablativo, femenino, singular, 1ª declinación', significationes: { es: 'la tierra' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o11',
+                    textus_latinus: "11. Nunc igitur maledictus eris super terram, quae aperuit os suum, et suscepit sanguinem fratris tui de manu tua.",
+                    translationes: { es: '<strong>Español</strong>: Ahora pues, maldito serás sobre la tierra, la cual abrió su boca y recibió la sangre de tu hermano de tu mano.' },
+                    verba: [
+                        { id_verbi: 'v11_1', terminus: 'Nunc', analysis_morphologicus: 'Adverbio', significationes: { es: 'Ahora' } },
+                        { id_verbi: 'v11_2', terminus: 'igitur', analysis_morphologicus: 'Conjunción conclusiva', significationes: { es: 'pues, por tanto' } },
+                        { id_verbi: 'v11_3', terminus: 'maledictus', analysis_morphologicus: 'Adjetivo (maledictus, -a, -um), nominativo, masculino, singular', significationes: { es: 'maldito' } },
+                        { id_verbi: 'v11_4', terminus: 'eris', analysis_morphologicus: 'Verbo (sum, esse, fuī), 2ª persona singular, futuro de indicativo', significationes: { es: 'serás' } },
+                        { id_verbi: 'v11_5', terminus: 'super', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'sobre' } },
+                        { id_verbi: 'v11_6', terminus: 'terram', analysis_morphologicus: 'Sustantivo (terra, terrae), acusativo, femenino, singular, 1ª declinación', significationes: { es: 'la tierra' } },
+                        { id_verbi: 'v11_7', terminus: 'quae', analysis_morphologicus: 'Pronombre relativo, nominativo, femenino, singular', significationes: { es: 'la cual' } },
+                        { id_verbi: 'v11_8', terminus: 'aperuit', analysis_morphologicus: 'Verbo (aperiō, aperīre, aperuī, apertum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'abrió' } },
+                        { id_verbi: 'v11_9', terminus: 'os', analysis_morphologicus: 'Sustantivo (ōs, ōris), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'boca' } },
+                        { id_verbi: 'v11_10', terminus: 'suum', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, neutro, singular', significationes: { es: 'su, suya' } },
+                        { id_verbi: 'v11_11', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v11_12', terminus: 'suscepit', analysis_morphologicus: 'Verbo (suscipiō, suscipere, suscēpī, susceptum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'recibió' } },
+                        { id_verbi: 'v11_13', terminus: 'sanguinem', analysis_morphologicus: 'Sustantivo (sanguis, sanguinis), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'la sangre' } },
+                        { id_verbi: 'v11_14', terminus: 'fratris', analysis_morphologicus: 'Sustantivo (frāter, frātris), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'de tu hermano' } },
+                        { id_verbi: 'v11_15', terminus: 'tui', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), genitivo, masculino, singular', significationes: { es: 'tuyo' } },
+                        { id_verbi: 'v11_16', terminus: 'de', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'de' } },
+                        { id_verbi: 'v11_17', terminus: 'manu', analysis_morphologicus: 'Sustantivo (manus, manūs), ablativo, femenino, singular, 4ª declinación', significationes: { es: 'mano' } },
+                        { id_verbi: 'v11_18', terminus: 'tua', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), ablativo, femenino, singular', significationes: { es: 'tu, tuya' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o12',
+                    textus_latinus: "12. Cum operatus fueris eam, non dabit tibi fructus suos: vagus et profugus eris super terram.",
+                    translationes: { es: '<strong>Español</strong>: Cuando trabajes la tierra, no te dará sus frutos; errante y fugitivo serás sobre la tierra.' },
+                    verba: [
+                        { id_verbi: 'v12_1', terminus: 'Cum', analysis_morphologicus: 'Conjunción', significationes: { es: 'Cuando' } },
+                        { id_verbi: 'v12_2', terminus: 'operatus fueris', analysis_morphologicus: 'Verbo (operor, operārī, operātus sum), 2ª persona singular, futuro perfecto de indicativo, deponente', significationes: { es: 'trabajes, cultives' } },
+                        { id_verbi: 'v12_3', terminus: 'eam', analysis_morphologicus: 'Pronombre personal (is, ea, id), acusativo, femenino, singular', significationes: { es: 'la (tierra)' } },
+                        { id_verbi: 'v12_4', terminus: 'non', analysis_morphologicus: 'Adverbio de negación', significationes: { es: 'no' } },
+                        { id_verbi: 'v12_5', terminus: 'dabit', analysis_morphologicus: 'Verbo (dō, dare, dedī, datum), 3ª persona singular, futuro de indicativo, voz activa', significationes: { es: 'dará' } },
+                        { id_verbi: 'v12_6', terminus: 'tibi', analysis_morphologicus: 'Pronombre personal (tū), dativo', significationes: { es: 'a ti, te' } },
+                        { id_verbi: 'v12_7', terminus: 'fructus', analysis_morphologicus: 'Sustantivo (frūctus, frūctūs), acusativo, masculino, plural, 4ª declinación', significationes: { es: 'frutos' } },
+                        { id_verbi: 'v12_8', terminus: 'suos', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, masculino, plural', significationes: { es: 'sus, suyos' } },
+                        { id_verbi: 'v12_9', terminus: 'vagus', analysis_morphologicus: 'Adjetivo (vagus, -a, -um), nominativo, masculino, singular', significationes: { es: 'errante, vagabundo' } },
+                        { id_verbi: 'v12_10', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v12_11', terminus: 'profugus', analysis_morphologicus: 'Adjetivo (profugus, -a, -um), nominativo, masculino, singular', significationes: { es: 'fugitivo' } },
+                        { id_verbi: 'v12_12', terminus: 'eris', analysis_morphologicus: 'Verbo (sum, esse, fuī), 2ª persona singular, futuro de indicativo', significationes: { es: 'serás' } },
+                        { id_verbi: 'v12_13', terminus: 'super', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'sobre' } },
+                        { id_verbi: 'v12_14', terminus: 'terram', analysis_morphologicus: 'Sustantivo (terra, terrae), acusativo, femenino, singular, 1ª declinación', significationes: { es: 'la tierra' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o13',
+                    textus_latinus: "13. Dixitque Cain ad Dominum: Major est iniquitas mea, quam ut veniam merear.",
+                    translationes: { es: '<strong>Español</strong>: Y dijo Caín al Señor: Mi maldad es demasiado grande para que yo merezca el perdón.' },
+                    verba: [
+                        { id_verbi: 'v13_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (dijo) y -que (y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v13_2', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v13_3', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'a' } },
+                        { id_verbi: 'v13_4', terminus: 'Dominum', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), acusativo, masculino, singular, 2ª declinación', significationes: { es: 'al Señor' } },
+                        { id_verbi: 'v13_5', terminus: 'Major', analysis_morphologicus: 'Adjetivo comparativo (māgnus), nominativo, femenino, singular', significationes: { es: 'más grande' } },
+                        { id_verbi: 'v13_6', terminus: 'est', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, presente de indicativo', significationes: { es: 'es' } },
+                        { id_verbi: 'v13_7', terminus: 'iniquitas', analysis_morphologicus: 'Sustantivo (inīquitās, inīquitātis), nominativo, femenino, singular, 3ª declinación', significationes: { es: 'maldad, iniquidad' } },
+                        { id_verbi: 'v13_8', terminus: 'mea', analysis_morphologicus: 'Adjetivo posesivo (meus, mea, meum), nominativo, femenino, singular', significationes: { es: 'mía' } },
+                        { id_verbi: 'v13_9', terminus: 'quam', analysis_morphologicus: 'Conjunción', significationes: { es: 'que' } },
+                        { id_verbi: 'v13_10', terminus: 'ut', analysis_morphologicus: 'Conjunción', significationes: { es: 'para que' } },
+                        { id_verbi: 'v13_11', terminus: 'veniam', analysis_morphologicus: 'Sustantivo (venia, veniae), acusativo, femenino, singular, 1ª declinación', significationes: { es: 'perdón, favor' } },
+                        { id_verbi: 'v13_12', terminus: 'merear', analysis_morphologicus: 'Verbo (mereor, merērī, meritus sum), 1ª persona singular, presente de subjuntivo, deponente', significationes: { es: 'merezca' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o14',
+                    textus_latinus: "14. Ecce ejicis me hodie a facie terrae, et a facie tua abscondar, et ero vagus et profugus in terra: omnis igitur qui invenerit me, occidet me.",
+                    translationes: { es: '<strong>Español</strong>: He aquí que me echas hoy de la faz de la tierra, y de tu presencia me esconderé, y seré errante y fugitivo en la tierra; por tanto, cualquiera que me encuentre, me matará.' },
+                    verba: [
+                        { id_verbi: 'v14_1', terminus: 'Ecce', analysis_morphologicus: 'Interjección', significationes: { es: 'He aquí' } },
+                        { id_verbi: 'v14_2', terminus: 'ejicis', analysis_morphologicus: 'Verbo (ēiciō, ēicere, ēiēcī, ēiectum), 2ª persona singular, presente de indicativo, voz activa', significationes: { es: 'echas, expulsas' } },
+                        { id_verbi: 'v14_3', terminus: 'me', analysis_morphologicus: 'Pronombre personal (ego), acusativo', significationes: { es: 'me' } },
+                        { id_verbi: 'v14_4', terminus: 'hodie', analysis_morphologicus: 'Adverbio', significationes: { es: 'hoy' } },
+                        { id_verbi: 'v14_5', terminus: 'a', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'de' } },
+                        { id_verbi: 'v14_6', terminus: 'facie', analysis_morphologicus: 'Sustantivo (faciēs, faciēī), ablativo, femenino, singular, 5ª declinación', significationes: { es: 'de la faz, de la superficie' } },
+                        { id_verbi: 'v14_7', terminus: 'terrae', analysis_morphologicus: 'Sustantivo (terra, terrae), genitivo, femenino, singular, 1ª declinación', significationes: { es: 'de la tierra' } },
+                        { id_verbi: 'v14_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v14_9', terminus: 'tua', analysis_morphologicus: 'Adjetivo posesivo (tuus, tua, tuum), ablativo, femenino, singular', significationes: { es: 'tuya' } },
+                        { id_verbi: 'v14_10', terminus: 'abscondar', analysis_morphologicus: 'Verbo (abscondō, abscondere, abscondī, absconditum), 1ª persona singular, futuro de indicativo, voz pasiva', significationes: { es: 'seré escondido, me esconderé' } },
+                        { id_verbi: 'v14_11', terminus: 'ero', analysis_morphologicus: 'Verbo (sum, esse, fuī), 1ª persona singular, futuro de indicativo', significationes: { es: 'seré' } },
+                        { id_verbi: 'v14_12', terminus: 'vagus', analysis_morphologicus: 'Adjetivo (vagus, -a, -um), nominativo, masculino, singular', significationes: { es: 'errante' } },
+                        { id_verbi: 'v14_13', terminus: 'profugus', analysis_morphologicus: 'Adjetivo (profugus, -a, -um), nominativo, masculino, singular', significationes: { es: 'fugitivo' } },
+                        { id_verbi: 'v14_14', terminus: 'in', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'en' } },
+                        { id_verbi: 'v14_15', terminus: 'terra', analysis_morphologicus: 'Sustantivo (terra, terrae), ablativo, femenino, singular, 1ª declinación', significationes: { es: 'en la tierra' } },
+                        { id_verbi: 'v14_16', terminus: 'omnis', analysis_morphologicus: 'Adjetivo (omnis, omne), nominativo, masculino, singular', significationes: { es: 'todo, cualquiera' } },
+                        { id_verbi: 'v14_17', terminus: 'igitur', analysis_morphologicus: 'Conjunción conclusiva', significationes: { es: 'por tanto' } },
+                        { id_verbi: 'v14_18', terminus: 'qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'quien' } },
+                        { id_verbi: 'v14_19', terminus: 'invenerit', analysis_morphologicus: 'Verbo (inveniō, invenīre, invēnī, inventum), 3ª persona singular, futuro perfecto de indicativo, voz activa', significationes: { es: 'encuentre' } },
+                        { id_verbi: 'v14_20', terminus: 'occidet', analysis_morphologicus: 'Verbo (occīdō, occīdere, occīdī, occīsum), 3ª persona singular, futuro de indicativo, voz activa', significationes: { es: 'matará' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o15',
+                    textus_latinus: "15. Dixitque ei Dominus: Nequaquam ita fiet: sed omnis qui occiderit Cain, septuplum punietur. Posuitque Dominus Cain signum, ut non interficeret eum omnis qui invenisset eum.",
+                    translationes: { es: '<strong>Español</strong>: Y le dijo el Señor: De ninguna manera será así; sino que todo el que mate a Caín, será castigado siete veces. Y puso el Señor una señal en Caín, para que no lo matara todo el que lo encontrase.' },
+                    verba: [
+                        { id_verbi: 'v15_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (dijo) y -que (y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v15_2', terminus: 'ei', analysis_morphologicus: 'Pronombre personal (is, ea, id), dativo, masculino, singular', significationes: { es: 'a él, le' } },
+                        { id_verbi: 'v15_3', terminus: 'Dominus', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'el Señor' } },
+                        { id_verbi: 'v15_4', terminus: 'Nequaquam', analysis_morphologicus: 'Adverbio', significationes: { es: 'de ninguna manera' } },
+                        { id_verbi: 'v15_5', terminus: 'ita', analysis_morphologicus: 'Adverbio', significationes: { es: 'así' } },
+                        { id_verbi: 'v15_6', terminus: 'fiet', analysis_morphologicus: 'Verbo (fīō, fierī, factus sum), 3ª persona singular, futuro de indicativo', significationes: { es: 'sucederá, será hecho' } },
+                        { id_verbi: 'v15_7', terminus: 'sed', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'sino, pero' } },
+                        { id_verbi: 'v15_8', terminus: 'omnis', analysis_morphologicus: 'Adjetivo (omnis, omne), nominativo, masculino, singular', significationes: { es: 'todo, cualquiera' } },
+                        { id_verbi: 'v15_9', terminus: 'qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'quien' } },
+                        { id_verbi: 'v15_10', terminus: 'occiderit', analysis_morphologicus: 'Verbo (occīdō, occīdere, occīdī, occīsum), 3ª persona singular, futuro perfecto de indicativo, voz activa', significationes: { es: 'mate' } },
+                        { id_verbi: 'v15_11', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), acusativo, masculino, singular (indeclinable)', significationes: { es: 'a Caín' } },
+                        { id_verbi: 'v15_12', terminus: 'septuplum', analysis_morphologicus: 'Adverbio', significationes: { es: 'siete veces' } },
+                        { id_verbi: 'v15_13', terminus: 'punietur', analysis_morphologicus: 'Verbo (pūniō, pūnīre, pūnīvī, pūnītum), 3ª persona singular, futuro de indicativo, voz pasiva', significationes: { es: 'será castigado' } },
+                        { id_verbi: 'v15_14', terminus: 'Posuitque', analysis_morphologicus: 'Compuesto de posuit (verbo pōnō, 3ª pers. sing. perfecto - puso) y -que (y)', significationes: { es: 'y puso' } },
+                        { id_verbi: 'v15_15', terminus: 'signum', analysis_morphologicus: 'Sustantivo (signum, -ī), acusativo, neutro, singular, 2ª declinación', significationes: { es: 'una señal' } },
+                        { id_verbi: 'v15_16', terminus: 'ut', analysis_morphologicus: 'Conjunción', significationes: { es: 'para que' } },
+                        { id_verbi: 'v15_17', terminus: 'non', analysis_morphologicus: 'Adverbio de negación', significationes: { es: 'no' } },
+                        { id_verbi: 'v15_18', terminus: 'interficeret', analysis_morphologicus: 'Verbo (interficiō, interficere, interfēcī, interfectum), 3ª persona singular, imperfecto de subjuntivo, voz activa', significationes: { es: 'matara' } },
+                        { id_verbi: 'v15_19', terminus: 'eum', analysis_morphologicus: 'Pronombre personal (is, ea, id), acusativo, masculino, singular', significationes: { es: 'a él, lo' } },
+                        { id_verbi: 'v15_20', terminus: 'invenisset', analysis_morphologicus: 'Verbo (inveniō, invenīre, invēnī, inventum), 3ª persona singular, pluscuamperfecto de subjuntivo, voz activa', significationes: { es: 'encontrase' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o16',
+                    textus_latinus: "16. Egressusque Cain a facie Domini, habitavit profugus in terra ad orientalem plagam Eden.",
+                    translationes: { es: '<strong>Español</strong>: Y salió Caín de la presencia del Señor, y habitó como fugitivo en la tierra, en la región oriental de Edén.' },
+                    verba: [
+                        { id_verbi: 'v16_1', terminus: 'Egressusque', analysis_morphologicus: 'Compuesto de ēgressus (participio perfecto de ēgredior - habiendo salido) y -que (y)', significationes: { es: 'y habiendo salido' } },
+                        { id_verbi: 'v16_2', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v16_3', terminus: 'a', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'de' } },
+                        { id_verbi: 'v16_4', terminus: 'facie', analysis_morphologicus: 'Sustantivo (faciēs, faciēī), ablativo, femenino, singular, 5ª declinación', significationes: { es: 'de la presencia, de la faz' } },
+                        { id_verbi: 'v16_5', terminus: 'Domini', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), genitivo, masculino, singular, 2ª declinación', significationes: { es: 'del Señor' } },
+                        { id_verbi: 'v16_6', terminus: 'habitavit', analysis_morphologicus: 'Verbo (habitō, habitāre, habitāvī, habitātum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'habitó' } },
+                        { id_verbi: 'v16_7', terminus: 'profugus', analysis_morphologicus: 'Adjetivo (profugus, -a, -um), nominativo, masculino, singular', significationes: { es: 'fugitivo' } },
+                        { id_verbi: 'v16_8', terminus: 'in', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'en' } },
+                        { id_verbi: 'v16_9', terminus: 'terra', analysis_morphologicus: 'Sustantivo (terra, terrae), ablativo, femenino, singular, 1ª declinación', significationes: { es: 'en la tierra' } },
+                        { id_verbi: 'v16_10', terminus: 'ad', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'hacia' } },
+                        { id_verbi: 'v16_11', terminus: 'orientalem', analysis_morphologicus: 'Adjetivo (orientālis, -e), acusativo, femenino, singular', significationes: { es: 'oriental' } },
+                        { id_verbi: 'v16_12', terminus: 'plagam', analysis_morphologicus: 'Sustantivo (plaga, -ae), acusativo, femenino, singular, 1ª declinación', significationes: { es: 'región' } },
+                        { id_verbi: 'v16_13', terminus: 'Eden', analysis_morphologicus: 'Nombre propio (Eden), genitivo (indeclinable)', significationes: { es: 'de Edén' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o17',
+                    textus_latinus: "17. Cognovit autem Cain uxorem suam, quae concepit, et peperit Henoch: et aedificavit civitatem, vocavitque nomen ejus ex nomine filii sui, Henoch.",
+                    translationes: { es: '<strong>Español</strong>: Y conoció Caín a su mujer, la cual concibió y dio a luz a Enoc; y edificó una ciudad, y llamó su nombre según el nombre de su hijo, Enoc.' },
+                    verba: [
+                        { id_verbi: 'v17_1', terminus: 'Cognovit', analysis_morphologicus: 'Verbo (cognōscō, cognōscere, cognōvī, cognitum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'conoció' } },
+                        { id_verbi: 'v17_2', terminus: 'autem', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'y, pero' } },
+                        { id_verbi: 'v17_3', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v17_4', terminus: 'uxorem', analysis_morphologicus: 'Sustantivo (uxor, uxōris), acusativo, femenino, singular, 3ª declinación', significationes: { es: 'esposa' } },
+                        { id_verbi: 'v17_5', terminus: 'suam', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, femenino, singular', significationes: { es: 'su, suya' } },
+                        { id_verbi: 'v17_6', terminus: 'quae', analysis_morphologicus: 'Pronombre relativo, nominativo, femenino, singular', significationes: { es: 'la cual' } },
+                        { id_verbi: 'v17_7', terminus: 'concepit', analysis_morphologicus: 'Verbo (concipiō, concipere, concēpī, conceptum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'concibió' } },
+                        { id_verbi: 'v17_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v17_9', terminus: 'peperit', analysis_morphologicus: 'Verbo (pariō, parere, peperī, partum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'dio a luz' } },
+                        { id_verbi: 'v17_10', terminus: 'Henoch', analysis_morphologicus: 'Nombre propio (Henoch), acusativo/indeclinable, masculino, singular', significationes: { es: 'a Enoc' } },
+                        { id_verbi: 'v17_11', terminus: 'aedificavit', analysis_morphologicus: 'Verbo (aedificō, aedificāre, aedificāvī, aedificātum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'edificó' } },
+                        { id_verbi: 'v17_12', terminus: 'civitatem', analysis_morphologicus: 'Sustantivo (cīvitās, cīvitātis), acusativo, femenino, singular, 3ª declinación', significationes: { es: 'una ciudad' } },
+                        { id_verbi: 'v17_13', terminus: 'vocavitque', analysis_morphologicus: 'Compuesto de vocāvit (verbo vocō, 3ª pers. sing. perfecto - llamó) y -que (y)', significationes: { es: 'y llamó' } },
+                        { id_verbi: 'v17_14', terminus: 'nomen', analysis_morphologicus: 'Sustantivo (nōmen, nōminis), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'el nombre' } },
+                        { id_verbi: 'v17_15', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, femenino, singular', significationes: { es: 'de ella (la ciudad)' } },
+                        { id_verbi: 'v17_16', terminus: 'ex', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'según, a partir de' } },
+                        { id_verbi: 'v17_17', terminus: 'filii', analysis_morphologicus: 'Sustantivo (fīlius, fīliī), genitivo, masculino, singular, 2ª declinación', significationes: { es: 'del hijo' } },
+                        { id_verbi: 'v17_18', terminus: 'sui', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), genitivo, masculino, singular', significationes: { es: 'suyo' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o18',
+                    textus_latinus: "18. Porro Henoch genuit Irad, et Irad genuit Maviael, et Maviael genuit Mathusael, et Mathusael genuit Lamech.",
+                    translationes: { es: '<strong>Español</strong>: Y Enoc engendró a Irad, e Irad engendró a Maviael, y Maviael engendró a Matusael, y Matusael engendró a Lamec.' },
+                    verba: [
+                        { id_verbi: 'v18_1', terminus: 'Porro', analysis_morphologicus: 'Adverbio', significationes: { es: 'además, y' } },
+                        { id_verbi: 'v18_2', terminus: 'Henoch', analysis_morphologicus: 'Nombre propio (Henoch), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Enoc' } },
+                        { id_verbi: 'v18_3', terminus: 'genuit', analysis_morphologicus: 'Verbo (gignō, gignere, genuī, genitum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'engendró' } },
+                        { id_verbi: 'v18_4', terminus: 'Irad', analysis_morphologicus: 'Nombre propio (Irad), acusativo/nominativo, masculino, singular (indeclinable)', significationes: { es: 'Irad' } },
+                        { id_verbi: 'v18_5', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'e' } },
+                        { id_verbi: 'v18_6', terminus: 'Maviael', analysis_morphologicus: 'Nombre propio (Maviael), acusativo/nominativo, masculino, singular (indeclinable)', significationes: { es: 'Maviael' } },
+                        { id_verbi: 'v18_7', terminus: 'Mathusael', analysis_morphologicus: 'Nombre propio (Mathusael), acusativo/nominativo, masculino, singular (indeclinable)', significationes: { es: 'Matusael' } },
+                        { id_verbi: 'v18_8', terminus: 'Lamech', analysis_morphologicus: 'Nombre propio (Lamech), acusativo, masculino, singular (indeclinable)', significationes: { es: 'Lamec' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o19',
+                    textus_latinus: "19. Qui accepit duas uxores, nomen uni Ada, et nomen alteri Sella.",
+                    translationes: { es: '<strong>Español</strong>: Lamec tomó dos mujeres; el nombre de una era Ada, y el nombre de la otra, Sela.' },
+                    verba: [
+                        { id_verbi: 'v19_1', terminus: 'Qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'Quien (Lamec)' } },
+                        { id_verbi: 'v19_2', terminus: 'accepit', analysis_morphologicus: 'Verbo (accipiō, accipere, accēpī, acceptum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'tomó, aceptó' } },
+                        { id_verbi: 'v19_3', terminus: 'duas', analysis_morphologicus: 'Numeral (duo, duae, duo), acusativo, femenino, plural', significationes: { es: 'dos' } },
+                        { id_verbi: 'v19_4', terminus: 'uxores', analysis_morphologicus: 'Sustantivo (uxor, uxōris), acusativo, femenino, plural, 3ª declinación', significationes: { es: 'esposas' } },
+                        { id_verbi: 'v19_5', terminus: 'nomen', analysis_morphologicus: 'Sustantivo (nōmen, nōminis), nominativo, neutro, singular, 3ª declinación', significationes: { es: 'el nombre' } },
+                        { id_verbi: 'v19_6', terminus: 'uni', analysis_morphologicus: 'Numeral (ūnus, ūna, ūnum), dativo, femenino, singular', significationes: { es: 'a una' } },
+                        { id_verbi: 'v19_7', terminus: 'Ada', analysis_morphologicus: 'Nombre propio (Ada, Adae), nominativo, femenino, singular, 1ª declinación', significationes: { es: 'Ada' } },
+                        { id_verbi: 'v19_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v19_9', terminus: 'alteri', analysis_morphologicus: 'Adjetivo (alter, altera, alterum), dativo, femenino, singular', significationes: { es: 'a la otra' } },
+                        { id_verbi: 'v19_10', terminus: 'Sella', analysis_morphologicus: 'Nombre propio (Sella, Sellae), nominativo, femenino, singular, 1ª declinación', significationes: { es: 'Sela' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o20',
+                    textus_latinus: "20. Genuitque Ada Jabel, qui fuit pater habitantium in tentoriis, atque pastorum.",
+                    translationes: { es: '<strong>Español</strong>: Y Ada dio a luz a Jabel, quien fue padre de los que habitan en tiendas y de los pastores.' },
+                    verba: [
+                        { id_verbi: 'v20_1', terminus: 'Genuitque', analysis_morphologicus: 'Compuesto de genuit (engendró) y -que (y)', significationes: { es: 'y engendró' } },
+                        { id_verbi: 'v20_2', terminus: 'Ada', analysis_morphologicus: 'Nombre propio (Ada, Adae), nominativo, femenino, singular, 1ª declinación', significationes: { es: 'Ada' } },
+                        { id_verbi: 'v20_3', terminus: 'Jabel', analysis_morphologicus: 'Nombre propio (Jabel), acusativo, masculino, singular (indeclinable)', significationes: { es: 'a Jabel' } },
+                        { id_verbi: 'v20_4', terminus: 'qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'quien' } },
+                        { id_verbi: 'v20_5', terminus: 'fuit', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, perfecto de indicativo', significationes: { es: 'fue' } },
+                        { id_verbi: 'v20_6', terminus: 'pater', analysis_morphologicus: 'Sustantivo (pater, patris), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'padre' } },
+                        { id_verbi: 'v20_7', terminus: 'habitantium', analysis_morphologicus: 'Verbo (habitō, habitāre) participio presente, genitivo, masculino, plural', significationes: { es: 'de los que habitan' } },
+                        { id_verbi: 'v20_8', terminus: 'in', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'en' } },
+                        { id_verbi: 'v20_9', terminus: 'tentoriis', analysis_morphologicus: 'Sustantivo (tentōrium, -ī), ablativo, neutro, plural, 2ª declinación', significationes: { es: 'en tiendas' } },
+                        { id_verbi: 'v20_10', terminus: 'atque', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y también, y' } },
+                        { id_verbi: 'v20_11', terminus: 'pastorum', analysis_morphologicus: 'Sustantivo (pāstor, pāstōris), genitivo, masculino, plural, 3ª declinación', significationes: { es: 'de los pastores' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o21',
+                    textus_latinus: "21. Et nomen fratris ejus Jubal: ipse fuit pater canentium cithara et organo.",
+                    translationes: { es: '<strong>Español</strong>: Y el nombre de su hermano fue Jubal; él fue el padre de todos los que tocan la cítara y la flauta.' },
+                    verba: [
+                        { id_verbi: 'v21_1', terminus: 'Et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v21_2', terminus: 'nomen', analysis_morphologicus: 'Sustantivo (nōmen, nōminis), nominativo, neutro, singular, 3ª declinación', significationes: { es: 'el nombre' } },
+                        { id_verbi: 'v21_3', terminus: 'fratris', analysis_morphologicus: 'Sustantivo (frāter, frātris), genitivo, masculino, singular, 3ª declinación', significationes: { es: 'del hermano' } },
+                        { id_verbi: 'v21_4', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino, singular', significationes: { es: 'de él, su' } },
+                        { id_verbi: 'v21_5', terminus: 'Jubal', analysis_morphologicus: 'Nombre propio (Jubal), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Jubal' } },
+                        { id_verbi: 'v21_6', terminus: 'ipse', analysis_morphologicus: 'Pronombre enfático, nominativo, masculino, singular', significationes: { es: 'él mismo' } },
+                        { id_verbi: 'v21_7', terminus: 'fuit', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, perfecto de indicativo', significationes: { es: 'fue' } },
+                        { id_verbi: 'v21_8', terminus: 'pater', analysis_morphologicus: 'Sustantivo (pater, patris), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'padre' } },
+                        { id_verbi: 'v21_9', terminus: 'canentium', analysis_morphologicus: 'Verbo (canō, canere) participio presente, genitivo, masculino, plural', significationes: { es: 'de los que tocan/cantan' } },
+                        { id_verbi: 'v21_10', terminus: 'cithara', analysis_morphologicus: 'Sustantivo (cithara, -ae), ablativo, femenino, singular, 1ª declinación', significationes: { es: 'con la cítara' } },
+                        { id_verbi: 'v21_11', terminus: 'organo', analysis_morphologicus: 'Sustantivo (organum, -ī), ablativo, neutro, singular, 2ª declinación', significationes: { es: 'con la flauta/órgano' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o22',
+                    textus_latinus: "22. Sella quoque genuit Tubalcain, qui fuit malleator et faber in cuncta opera aeris et ferri. Soror vero Tubalcain, Noema.",
+                    translationes: { es: '<strong>Español</strong>: Sela también dio a luz a Tubalcaín, que fue martillador y artífice de toda obra de bronce y de hierro. Y la hermana de Tubalcaín fue Noema.' },
+                    verba: [
+                        { id_verbi: 'v22_1', terminus: 'Sella', analysis_morphologicus: 'Nombre propio (Sella, Sellae), nominativo, femenino, singular, 1ª declinación', significationes: { es: 'Sela' } },
+                        { id_verbi: 'v22_2', terminus: 'quoque', analysis_morphologicus: 'Adverbio', significationes: { es: 'también' } },
+                        { id_verbi: 'v22_3', terminus: 'genuit', analysis_morphologicus: 'Verbo (gignō, gignere, genuī, genitum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'engendró' } },
+                        { id_verbi: 'v22_4', terminus: 'Tubalcain', analysis_morphologicus: 'Nombre propio (Tubalcain), acusativo/genitivo, masculino, singular (indeclinable)', significationes: { es: 'a Tubalcaín' } },
+                        { id_verbi: 'v22_5', terminus: 'qui', analysis_morphologicus: 'Pronombre relativo, nominativo, masculino, singular', significationes: { es: 'quien' } },
+                        { id_verbi: 'v22_6', terminus: 'fuit', analysis_morphologicus: 'Verbo (sum, esse, fuī), 3ª persona singular, perfecto de indicativo', significationes: { es: 'fue' } },
+                        { id_verbi: 'v22_7', terminus: 'malleator', analysis_morphologicus: 'Sustantivo (malleātor, malleātōris), nominativo, masculino, singular, 3ª declinación', significationes: { es: 'martillador, forjador' } },
+                        { id_verbi: 'v22_8', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v22_9', terminus: 'faber', analysis_morphologicus: 'Sustantivo (faber, fabrī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'artífice, artesano' } },
+                        { id_verbi: 'v22_10', terminus: 'in', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'en toda' } },
+                        { id_verbi: 'v22_11', terminus: 'cuncta', analysis_morphologicus: 'Adjetivo (cunctus, -a, -um), acusativo, neutro, plural', significationes: { es: 'toda' } },
+                        { id_verbi: 'v22_12', terminus: 'opera', analysis_morphologicus: 'Sustantivo (opus, operis), acusativo, neutro, plural, 3ª declinación', significationes: { es: 'obra' } },
+                        { id_verbi: 'v22_13', terminus: 'aeris', analysis_morphologicus: 'Sustantivo (aes, aeris), genitivo, neutro, singular, 3ª declinación', significationes: { es: 'de bronce' } },
+                        { id_verbi: 'v22_14', terminus: 'ferri', analysis_morphologicus: 'Sustantivo (ferrum, -ī), genitivo, neutro, singular, 2ª declinación', significationes: { es: 'de hierro' } },
+                        { id_verbi: 'v22_15', terminus: 'Soror', analysis_morphologicus: 'Sustantivo (soror, sorōris), nominativo, femenino, singular, 3ª declinación', significationes: { es: 'la hermana' } },
+                        { id_verbi: 'v22_16', terminus: 'vero', analysis_morphologicus: 'Adverbio', significationes: { es: 'y, en verdad' } },
+                        { id_verbi: 'v22_17', terminus: 'Noema', analysis_morphologicus: 'Nombre propio (Noema, Noemae), nominativo, femenino, singular (indeclinable)', significationes: { es: 'Noema' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o23',
+                    textus_latinus: "23. Dixitque Lamech uxoribus suis Adae et Sellae: Audite vocem meam, uxores Lamech; auscultate sermonem meum: quoniam occidi virum in vulnus meum, et adolescentulum in livorem meum.",
+                    translationes: { es: '<strong>Español</strong>: Y dijo Lamec a sus mujeres Ada y Sela: Oíd mi voz, mujeres de Lamec; escuchad mi palabra: porque he matado a un hombre por mi herida, y a un joven por mi contusión.' },
+                    verba: [
+                        { id_verbi: 'v23_1', terminus: 'Dixitque', analysis_morphologicus: 'Compuesto de dīxit (dijo) y -que (y)', significationes: { es: 'y dijo' } },
+                        { id_verbi: 'v23_2', terminus: 'Lamech', analysis_morphologicus: 'Nombre propio (Lamech), nominativo/genitivo, masculino, singular (indeclinable)', significationes: { es: 'Lamec' } },
+                        { id_verbi: 'v23_3', terminus: 'uxoribus', analysis_morphologicus: 'Sustantivo (uxor, uxōris), dativo, femenino, plural, 3ª declinación', significationes: { es: 'a sus mujeres' } },
+                        { id_verbi: 'v23_4', terminus: 'suis', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), dativo, femenino, plural', significationes: { es: 'suyas' } },
+                        { id_verbi: 'v23_5', terminus: 'Adae', analysis_morphologicus: 'Nombre propio (Ada, Adae), dativo, femenino, singular, 1ª declinación', significationes: { es: 'a Ada' } },
+                        { id_verbi: 'v23_6', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v23_7', terminus: 'Sellae', analysis_morphologicus: 'Nombre propio (Sella, Sellae), dativo, femenino, singular, 1ª declinación', significationes: { es: 'a Sela' } },
+                        { id_verbi: 'v23_8', terminus: 'Audite', analysis_morphologicus: 'Verbo (audiō, audīre, audīvī, audītum), 2ª persona plural, imperativo presente, voz activa', significationes: { es: 'oíd' } },
+                        { id_verbi: 'v23_9', terminus: 'vocem', analysis_morphologicus: 'Sustantivo (vōx, vōcis), acusativo, femenino, singular, 3ª declinación', significationes: { es: 'la voz' } },
+                        { id_verbi: 'v23_10', terminus: 'meam', analysis_morphologicus: 'Adjetivo posesivo (meus, mea, meum), acusativo, femenino, singular', significationes: { es: 'mía' } },
+                        { id_verbi: 'v23_11', terminus: 'uxores', analysis_morphologicus: 'Sustantivo (uxor, uxōris), vocativo, femenino, plural, 3ª declinación', significationes: { es: 'oh, mujeres' } },
+                        { id_verbi: 'v23_12', terminus: 'auscultate', analysis_morphologicus: 'Verbo (auscultō, auscultāre, auscultāvī, auscultātum), 2ª persona plural, imperativo presente, voz activa', significationes: { es: 'escuchad' } },
+                        { id_verbi: 'v23_13', terminus: 'sermonem', analysis_morphologicus: 'Sustantivo (sermō, sermōnis), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'la palabra, el discurso' } },
+                        { id_verbi: 'v23_14', terminus: 'meum', analysis_morphologicus: 'Adjetivo posesivo (meus, mea, meum), acusativo, masculino, singular', significationes: { es: 'mío' } },
+                        { id_verbi: 'v23_15', terminus: 'quoniam', analysis_morphologicus: 'Conjunción causal', significationes: { es: 'porque' } },
+                        { id_verbi: 'v23_16', terminus: 'occidi', analysis_morphologicus: 'Verbo (occīdō, occīdere, occīdī, occīsum), 1ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'he matado' } },
+                        { id_verbi: 'v23_17', terminus: 'virum', analysis_morphologicus: 'Sustantivo (vir, virī), acusativo, masculino, singular, 2ª declinación', significationes: { es: 'a un hombre' } },
+                        { id_verbi: 'v23_18', terminus: 'in', analysis_morphologicus: 'Preposición de acusativo', significationes: { es: 'por, en' } },
+                        { id_verbi: 'v23_19', terminus: 'vulnus', analysis_morphologicus: 'Sustantivo (vulnus, vulneris), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'herida' } },
+                        { id_verbi: 'v23_20', terminus: 'adolescentulum', analysis_morphologicus: 'Sustantivo (adōlēscentulus, -ī), acusativo, masculino, singular, 2ª declinación', significationes: { es: 'a un joven' } },
+                        { id_verbi: 'v23_21', terminus: 'livorem', analysis_morphologicus: 'Sustantivo (līvor, līvōris), acusativo, masculino, singular, 3ª declinación', significationes: { es: 'contusión, golpe' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o24',
+                    textus_latinus: "24. Septuplum ultio dabitur de Cain: de Lamech vero septuagies septies.",
+                    translationes: { es: '<strong>Español</strong>: Siete veces será vengado Caín; pero Lamec, setenta veces siete.' },
+                    verba: [
+                        { id_verbi: 'v24_1', terminus: 'Septuplum', analysis_morphologicus: 'Adverbio', significationes: { es: 'siete veces' } },
+                        { id_verbi: 'v24_2', terminus: 'ultio', analysis_morphologicus: 'Sustantivo (ultiō, ultiōnis), nominativo, femenino, singular, 3ª declinación', significationes: { es: 'la venganza' } },
+                        { id_verbi: 'v24_3', terminus: 'dabitur', analysis_morphologicus: 'Verbo (dō, dare, dedī, datum), 3ª persona singular, futuro de indicativo, voz pasiva', significationes: { es: 'será dada' } },
+                        { id_verbi: 'v24_4', terminus: 'de', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'por, de' } },
+                        { id_verbi: 'v24_5', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), ablativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } },
+                        { id_verbi: 'v24_6', terminus: 'Lamech', analysis_morphologicus: 'Nombre propio (Lamech), ablativo, masculino, singular (indeclinable)', significationes: { es: 'Lamec' } },
+                        { id_verbi: 'v24_7', terminus: 'vero', analysis_morphologicus: 'Adverbio', significationes: { es: 'pero, en verdad' } },
+                        { id_verbi: 'v24_8', terminus: 'septuagies', analysis_morphologicus: 'Adverbio numeral', significationes: { es: 'setenta veces' } },
+                        { id_verbi: 'v24_9', terminus: 'septies', analysis_morphologicus: 'Adverbio numeral', significationes: { es: 'siete veces' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o25',
+                    textus_latinus: "25. Cognovit quoque adhuc Adam uxorem suam: et peperit filium, vocavitque nomen ejus Seth, dicens: Posuit mihi Deus semen aliud pro Abel, quem occidit Cain.",
+                    translationes: { es: '<strong>Español</strong>: Y conoció Adán de nuevo a su mujer; y ella dio a luz un hijo, y llamó su nombre Set, diciendo: Dios me ha puesto otra descendencia en lugar de Abel, a quien mató Caín.' },
+                    verba: [
+                        { id_verbi: 'v25_1', terminus: 'Cognovit', analysis_morphologicus: 'Verbo (cognōscō, cognōscere, cognōvī, cognitum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'conoció' } },
+                        { id_verbi: 'v25_2', terminus: 'quoque', analysis_morphologicus: 'Adverbio', significationes: { es: 'también, de nuevo' } },
+                        { id_verbi: 'v25_3', terminus: 'adhuc', analysis_morphologicus: 'Adverbio', significationes: { es: 'aún, de nuevo' } },
+                        { id_verbi: 'v25_4', terminus: 'Adam', analysis_morphologicus: 'Nombre propio (Adam), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Adán' } },
+                        { id_verbi: 'v25_5', terminus: 'uxorem', analysis_morphologicus: 'Sustantivo (uxor, uxōris), acusativo, femenino, singular, 3ª declinación', significationes: { es: 'esposa' } },
+                        { id_verbi: 'v25_6', terminus: 'suam', analysis_morphologicus: 'Adjetivo posesivo (suus, sua, suum), acusativo, femenino, singular', significationes: { es: 'suya' } },
+                        { id_verbi: 'v25_7', terminus: 'et', analysis_morphologicus: 'Conjunción copulativa', significationes: { es: 'y' } },
+                        { id_verbi: 'v25_8', terminus: 'peperit', analysis_morphologicus: 'Verbo (pariō, parere, peperī, partum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'dio a luz' } },
+                        { id_verbi: 'v25_9', terminus: 'filium', analysis_morphologicus: 'Sustantivo (fīlius, fīliī), acusativo, masculino, singular, 2ª declinación', significationes: { es: 'un hijo' } },
+                        { id_verbi: 'v25_10', terminus: 'vocavitque', analysis_morphologicus: 'Compuesto de vocāvit (llamó) y -que (y)', significationes: { es: 'y llamó' } },
+                        { id_verbi: 'v25_11', terminus: 'nomen', analysis_morphologicus: 'Sustantivo (nōmen, nōminis), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'el nombre' } },
+                        { id_verbi: 'v25_12', terminus: 'ejus', analysis_morphologicus: 'Pronombre personal/demostrativo (is, ea, id), genitivo, masculino, singular', significationes: { es: 'de él, su' } },
+                        { id_verbi: 'v25_13', terminus: 'Seth', analysis_morphologicus: 'Nombre propio (Seth), indeclinable', significationes: { es: 'Set' } },
+                        { id_verbi: 'v25_14', terminus: 'dicens', analysis_morphologicus: 'Verbo (dīcō, dīcere, dīxī, dictum), participio presente, nominativo, femenino, singular', significationes: { es: 'diciendo' } },
+                        { id_verbi: 'v25_15', terminus: 'Posuit', analysis_morphologicus: 'Verbo (pōnō, pōnere, posuī, positum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'ha puesto' } },
+                        { id_verbi: 'v25_16', terminus: 'mihi', analysis_morphologicus: 'Pronombre personal (ego), dativo', significationes: { es: 'a mí, me' } },
+                        { id_verbi: 'v25_17', terminus: 'Deus', analysis_morphologicus: 'Sustantivo (Deus, Deī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'Dios' } },
+                        { id_verbi: 'v25_18', terminus: 'semen', analysis_morphologicus: 'Sustantivo (sēmen, sēminis), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'descendencia, simiente' } },
+                        { id_verbi: 'v25_19', terminus: 'aliud', analysis_morphologicus: 'Adjetivo (alius, alia, aliud), acusativo, neutro, singular', significationes: { es: 'otra' } },
+                        { id_verbi: 'v25_20', terminus: 'pro', analysis_morphologicus: 'Preposición de ablativo', significationes: { es: 'en lugar de' } },
+                        { id_verbi: 'v25_21', terminus: 'Abel', analysis_morphologicus: 'Nombre propio (Abel), ablativo, masculino, singular (indeclinable)', significationes: { es: 'Abel' } },
+                        { id_verbi: 'v25_22', terminus: 'quem', analysis_morphologicus: 'Pronombre relativo, acusativo, masculino, singular', significationes: { es: 'a quien' } },
+                        { id_verbi: 'v25_23', terminus: 'occidit', analysis_morphologicus: 'Verbo (occīdō, occīdere, occīdī, occīsum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'mató' } },
+                        { id_verbi: 'v25_24', terminus: 'Cain', analysis_morphologicus: 'Nombre propio (Cain), nominativo, masculino, singular (indeclinable)', significationes: { es: 'Caín' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o26',
+                    textus_latinus: "26. Sed et Seth natus est filius, quem vocavit Enos: iste coepit invocare nomen Domini.",
+                    translationes: { es: '<strong>Español</strong>: Y también a Set le nació un hijo, a quien llamó Enós. Éste comenzó a invocar el nombre del Señor.' },
+                    verba: [
+                        { id_verbi: 'v26_1', terminus: 'Sed', analysis_morphologicus: 'Conjunción adversativa', significationes: { es: 'pero, y' } },
+                        { id_verbi: 'v26_2', terminus: 'et', analysis_morphologicus: 'Adverbio', significationes: { es: 'también' } },
+                        { id_verbi: 'v26_3', terminus: 'Seth', analysis_morphologicus: 'Nombre propio (Seth), dativo, masculino, singular (indeclinable)', significationes: { es: 'a Set' } },
+                        { id_verbi: 'v26_4', terminus: 'natus est', analysis_morphologicus: 'Verbo (nāscor, nāscī, nātus sum), 3ª persona singular, perfecto de indicativo, deponente', significationes: { es: 'nació' } },
+                        { id_verbi: 'v26_5', terminus: 'filius', analysis_morphologicus: 'Sustantivo (fīlius, fīliī), nominativo, masculino, singular, 2ª declinación', significationes: { es: 'un hijo' } },
+                        { id_verbi: 'v26_6', terminus: 'quem', analysis_morphologicus: 'Pronombre relativo, acusativo, masculino, singular', significationes: { es: 'a quien' } },
+                        { id_verbi: 'v26_7', terminus: 'vocavit', analysis_morphologicus: 'Verbo (vocō, vocāre, vocāvī, vocātum), 3ª persona singular, perfecto de indicativo, voz activa', significationes: { es: 'llamó' } },
+                        { id_verbi: 'v26_8', terminus: 'Enos', analysis_morphologicus: 'Nombre propio (Enos), indeclinable', significationes: { es: 'Enós' } },
+                        { id_verbi: 'v26_9', terminus: 'iste', analysis_morphologicus: 'Pronombre demostrativo, nominativo, masculino, singular', significationes: { es: 'éste' } },
+                        { id_verbi: 'v26_10', terminus: 'coepit', analysis_morphologicus: 'Verbo (coepī, coepisse), 3ª persona singular, perfecto de indicativo, voz activa (defectivo)', significationes: { es: 'comenzó' } },
+                        { id_verbi: 'v26_11', terminus: 'invocare', analysis_morphologicus: 'Verbo (invocō, invocāre, invocāvī, invocātum), infinitivo presente, voz activa', significationes: { es: 'a invocar' } },
+                        { id_verbi: 'v26_12', terminus: 'nomen', analysis_morphologicus: 'Sustantivo (nōmen, nōminis), acusativo, neutro, singular, 3ª declinación', significationes: { es: 'el nombre' } },
+                        { id_verbi: 'v26_13', terminus: 'Domini', analysis_morphologicus: 'Sustantivo (Dominus, Dominī), genitivo, masculino, singular, 2ª declinación', significationes: { es: 'del Señor' } }
+                    ]
+                }
+            ]
+        };
+        // =========================================================================================
+        // === FIN DE LA ZONA DE DATOS ===
+        // =========================================================================================
+
+        const paragrafusContentus = document.getElementById('paragrafus-contentus');
+        const marginaliaContentus = document.getElementById('marginalia-contentus');
+
+        let activumVerbum = null;
+        let activaOratio = null;
+
+        function reddeParagrafum() {
+            paragrafusContentus.innerHTML = '';
+            paragrafus.orationes.forEach(oratio => {
+                const oratioSpan = document.createElement('span');
+                oratioSpan.className = 'oratio block mb-4 p-2 rounded-md';
+                oratioSpan.dataset.oratioId = oratio.id_orationis;
+
+                let textusTemporarius = oratio.textus_latinus;
+                const verbaSorted = [...oratio.verba].sort((a,b) => b.terminus.length - a.terminus.length);
+
+                verbaSorted.forEach(verbum => {
+                    const regex = new RegExp(`\\b(${verbum.terminus.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&')})\\b`, 'g');
+                    const replacement = `<span class="verbum p-1 rounded-md" data-verbum-id="${verbum.id_verbi}">$1</span>`;
+                    textusTemporarius = textusTemporarius.replace(regex, replacement);
+                });
+
+                oratioSpan.innerHTML = textusTemporarius;
+                paragrafusContentus.appendChild(oratioSpan);
+            });
+        }
+        
+        function actualizaMarginalia() {
+            let htmlContentus = '';
+
+            // Sección para análisis morfológico
+            htmlContentus += `
+                <section id="analysis-morphologicus-section" class="mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Análisis Morfológico</h3>
+            `;
+            if (activumVerbum) {
+                htmlContentus += `
+                    <h4 class="text-2xl textum-classicum text-gray-800 mb-4">${activumVerbum.terminus}</h4>
+                    <div class="space-y-4">
+                        <div>
+                            <h5 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Análisis</h5>
+                            <p class="text-gray-700 mt-1">${activumVerbum.analysis_morphologicus}</p>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-sm uppercase text-gray-500 tracking-wider">Significado</h5>
+                            <p class="text-gray-700 mt-1"><strong>Español:</strong> ${activumVerbum.significationes.es}</p>
+                        </div>
+                    </div>
+                `;
+            } else {
+                htmlContentus += `<div class="p-4 bg-stone-200 rounded-md text-gray-600"><p>Seleccione una palabra para ver su análisis.</p></div>`;
+            }
+            htmlContentus += `</section>`;
+
+            // Sección para traducción de la oración, solo si hay una oración activa
+            if (activaOratio) {
+                htmlContentus += `
+                    <hr class="border-stone-300 my-6">
+                    <section id="analysis-orationis-section">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Traducción de la Frase</h3>
+                        <div class="space-y-3">
+                             <p class="text-gray-800 textum-classicum bg-stone-200 p-3 rounded-md">${activaOratio.textus_latinus}</p>
+                             <div class="text-gray-700 mt-2">${activaOratio.translationes.es}</div>
+                        </div>
+                    </section>
+                `;
+            }
+            
+            marginaliaContentus.innerHTML = htmlContentus;
+        }
+
+        paragrafusContentus.addEventListener('click', (e) => {
+            const verbumTarget = e.target.closest('.verbum');
+            const oratioTarget = e.target.closest('.oratio');
+
+            document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+
+            if (verbumTarget) {
+                e.stopPropagation();
+                
+                const verbumId = verbumTarget.dataset.verbumId;
+                const oratioId = oratioTarget.dataset.oratioId;
+                
+                activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+                activumVerbum = activaOratio.verba.find(v => v.id_verbi === verbumId);
+
+                verbumTarget.classList.add('activus');
+                oratioTarget.classList.add('activus');
+
+            } else if (oratioTarget) {
+                const oratioId = oratioTarget.dataset.oratioId;
+
+                activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+                activumVerbum = null;
+
+                oratioTarget.classList.add('activus');
+            }
+            
+            actualizaMarginalia();
+        });
+
+        // --- Inicialización ---
+        reddeParagrafum();
+        actualizaMarginalia(); // Muestra el estado inicial del panel lateral
+    });
+    </script>
+</body>
+</html>
